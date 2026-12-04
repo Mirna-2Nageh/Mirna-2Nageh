@@ -1,76 +1,86 @@
-<h1 align="left">Hi 👋! It is Mirna</h1>
+# Mirna Nageh
 
-###
+### AI Software Engineer | Applied AI & Intelligent Systems
 
-<h2 align="left">Machine Learning |Deep Learning Enthusiast |Data Scientist@DEPI</h2>
+I build end-to-end AI systems, translating business requirements into practical engineering solutions — from applied research and system architecture to implementation, evaluation, integration, and deployment.
 
-###
+My work spans Agentic AI, Generative AI, Computer Vision, Conversational AI, and AI-powered software systems.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mirna-2Nageh&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=Mirna-2Nageh&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mirna-2Nageh&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
+[Portfolio](https://mirna-2nageh.github.io/MY_Portofolio/) · [LinkedIn](https://www.linkedin.com/in/mirna-nageh-botros/) · [Dark Synapses](https://darksynapses.org) · [Email](mailto:mirnanagehb.w@gmail.com)
 
-###
+---
 
-<div align="left">
-  <a href="mirnanagehb.w@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/mirna-nageh-botros/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+## Engineering Focus
 
-###
+| Domain | Engineering Scope |
+| :--- | :--- |
+| Agentic & Generative AI | Stateful agents, multi-step workflows, LLM orchestration, RAG, and intelligent automation |
+| Computer Vision | Real-time visual inference, detection, tracking, segmentation, and virtual try-on systems |
+| Conversational & Voice AI | Real-time conversational pipelines, speech processing, and voice-driven automation |
+| AI Software Engineering | Backend architecture, API development, asynchronous processing, database integration, and deployment |
+| AI Evaluation & Reliability | Benchmarking, regression testing, model evaluation, latency optimization, and system reliability |
 
-<p align="left">Passionate and hard-working data scientist with expertise in data collection, preprocessing, exploratory analysis, feature engineering, and model development. I have a strong command of Python libraries such as Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn (ML), and NLTK (NLP), as well as SQL for database management and query optimization.<br>- Data Collection & Web Scraping : - Skilled in extracting data from APIs, web pages, and structured/unstructured sources using BeautifulSoup, Scrapy, and Selenium.<br>- Data Cleaning & Preprocessing : - Proficient in handling missing values, outliers, duplicates, and feature engineering for high-quality datasets.<br>- Exploratory Data Analysis (EDA) : - Experienced in statistical analysis, data visualization, and correlation analysis using Matplotlib, Seaborn, and Pandas Profiling.<br>- Feature Engineering & Model Training : - Expertise in encoding, scaling, dimensionality reduction (PCA, t-SNE), and selecting the right ML models like Linear Regression, Decision Trees, SVM, Random Forest, XGBoost, K-Means, and Deep Learning models (CNN, RNN, Transformers).</p>
+## Selected Projects
 
-###
+| Project | Overview |
+| :--- | :--- |
+| **CONAN** | Agentic AI system for legal intelligence and knowledge retrieval |
+| **KAREN** | Stateful AI assistant for contextual conversations, technical consultation, and service discovery |
+| **Real-Time Vision & VTO** | Computer vision systems for real-time tracking, visual inference, and interactive applications |
+| **Tasbeeh** | Full-stack AI platform for Quran learning, recitation analysis, and educational workflows |
+| **Conversational Voice AI** | Real-time conversational systems and voice-driven business workflows |
+| **Agentic AI Waiter** | AI-powered automation for customer interactions and service operations |
+| **Bilingual RAG** | Retrieval-augmented generation for multilingual knowledge systems |
+| **Skin Analysis** | Applied computer vision research for facial feature analysis and wrinkle segmentation |
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="30" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="30" alt="kaggle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" alt="linkedin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="30" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="30" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="30" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="30" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="30" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-</div>
+Detailed project descriptions, engineering contributions, and available demonstrations are presented in my [professional portfolio](https://mirna-2nageh.github.io/MY_Portofolio/).
 
-###
+## Technical Stack
+
+**Languages & AI**
+
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python)
+![PyTorch](https://img.shields.io/badge/PyTorch-181818?style=flat-square&logo=pytorch)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-181818?style=flat-square&logo=tensorflow)
+![OpenCV](https://img.shields.io/badge/OpenCV-181818?style=flat-square&logo=opencv)
+![ONNX](https://img.shields.io/badge/ONNX-181818?style=flat-square&logo=onnx)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-181818?style=flat-square&logo=huggingface)
+
+**Agentic AI & Real-Time Systems**
+
+![LangChain](https://img.shields.io/badge/LangChain-181818?style=flat-square&logo=langchain)
+![LangGraph](https://img.shields.io/badge/LangGraph-181818?style=flat-square&logo=langgraph)
+![LiveKit](https://img.shields.io/badge/LiveKit-181818?style=flat-square)
+![Pipecat](https://img.shields.io/badge/Pipecat-181818?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-181818?style=flat-square)
+
+**Backend & Data Infrastructure**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-181818?style=flat-square&logo=fastapi)
+![Celery](https://img.shields.io/badge/Celery-181818?style=flat-square&logo=celery)
+![Redis](https://img.shields.io/badge/Redis-181818?style=flat-square&logo=redis)
+![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=flat-square&logo=mongodb)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql)
+
+**Software Engineering & Deployment**
+
+![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker)
+![Linux](https://img.shields.io/badge/Linux-181818?style=flat-square&logo=linux)
+![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-181818?style=flat-square&logo=githubactions)
+![Pytest](https://img.shields.io/badge/Pytest-181818?style=flat-square&logo=pytest)
+![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react)
+
+## Engineering Approach
+
+- Understand the problem and its business constraints before selecting a technical solution.
+- Evaluate candidate architectures and models against practical requirements.
+- Build modular, maintainable, and testable AI software.
+- Measure system behavior, accuracy, latency, and reliability.
+- Integrate AI capabilities into usable applications and operational workflows.
+
+---
+
+**Professional inquiries and collaboration**
+
+[LinkedIn](https://www.linkedin.com/in/mirna-nageh-botros/) · [Portfolio](https://mirna-2nageh.github.io/MY_Portofolio/) · [Email](mailto:mirnanagehb.w@gmail.com)
